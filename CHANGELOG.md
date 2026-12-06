@@ -5,6 +5,7 @@ All notable changes to `Tools for Apache Kafka®` are documented in this file.
 
 ### Fixed
 - Updated transitive dependencies to address security vulnerabilities in `fast-uri`, `browserslist`, and `qs`.
+- Updated `glob`, `node-forge`, `serialize-javascript`, `cross-spawn`, `@azure/identity`, `@azure/msal-node`, and `terser` to address security vulnerabilities.
 
 ## [0.31.0] - 2026-08-15
 
